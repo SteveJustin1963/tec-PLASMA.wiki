@@ -1,4 +1,4 @@
-Welcome to the tec-PLAZMA wiki!
+Welcome to the tec-PLASMA wiki!
 
 ## Title
 
